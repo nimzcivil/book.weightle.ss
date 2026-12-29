@@ -1,3 +1,5 @@
+> **Note:** This fork is maintained for the Persian (Farsi) translation of *Model Internals* by Matt Suiche. Translation work in progress.
+
 # Model Internals
 
 **A reverse engineer’s guide to following a model from checkpoint to execution.**
