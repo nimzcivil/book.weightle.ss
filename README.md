@@ -1,4 +1,4 @@
-> **Note:** This fork is maintained for the Persian (Farsi) translation of *Model Internals* by Matt Suiche. Translation work in progress.
+> **Note:** This fork is maintained by Nima Mansouri for the Persian (Farsi) translation of *Model Internals* by Matt Suiche. Translation work in progress.
 
 # Model Internals
 
